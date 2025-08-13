@@ -1,0 +1,546 @@
+/*navbar*/
+nav{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.nav-list{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: baseline;
+}
+.nav-list li{
+    text-decoration: none;
+    list-style-type: none;
+}
+nav i{
+    color: white;
+    font-size: 20px;
+}
+/*header*/
+header{
+    margin-top: 60px;
+}
+header h2{
+    font-size: 48px;
+    font-weight: 800;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+}
+header p{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+    padding: 20px 0px;
+}
+header span{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    background-color: black;
+    color: white;
+    padding: 4px;
+}
+.header img{
+    display: block;
+    max-width: 100%;
+}
+.header p{
+    font-size: 26px;
+    font-weight: 400;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: white;
+    padding: 20px 0px;
+}
+.header h1{
+     font-size: 68px;
+    font-weight: 800;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: white;
+}
+.header{
+    position: relative;
+}
+.header-box{
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+}
+.header button{
+    font-size: 16px;
+    font-weight: 800;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+    border: none;
+    background-color: rgb(255, 255, 255, 0.5);
+    padding: 8px 10px;
+}
+.header a{
+    color: black;
+    text-decoration: none;
+}
+.header button:hover{
+    background-color: #e9e5e5;
+}
+/*main*/
+.main{
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+.main>div{
+    flex-wrap: 350px;
+    flex-grow: 1;
+}
+.box1{
+    padding: 20px;
+    box-shadow: 0px 0px 20px;
+    margin-top: 20px;
+}
+.box2{
+    box-shadow: 0px 0px 20px;
+    background-color: black;
+    max-height: fit-content;
+    margin-top: 20px;
+}
+.box1 p{
+    max-width: 600px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+}
+.box2 p{
+    max-width: 600px;
+    font-size: 16px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    padding: 20px;
+    color: white;
+  
+}
+.box2 h2{
+    max-width: 600px;
+    font-size: 28px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    padding-top: 20px;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.box1 h2{
+    max-width: 600px;
+    font-size: 28px;
+    font-weight: 500;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    padding-top: 20px;
+    color: black;
+}
+.box1 h5{
+    max-width: 600px;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    padding: 10px 0px;
+    color: black;
+}
+.box1 span{
+    color: rgb(0, 0, 0, 0.6);
+}
+.box2 img{
+    display: block;
+    width: 100%;
+}
+.box1 img{
+    display: block;
+    width: 100%;
+} 
+.box1btn{
+    display: block;
+    max-width: 100%;
+    padding: 8px 10px;
+    border: 1px solid black;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+}
+.box1btn i{
+    color: black;
+    font-size: 20px;
+    padding-right: 10px;
+}
+.box1btn a{
+    color: black;
+    text-decoration: none;
+}
+.boxbtn1{
+    color: white;
+    display: block;
+    max-width: 100%;
+    padding: 8px 10px;
+    border: 1px solid black;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    background-color: black;
+}
+.boxbtn1 a{
+    color: white;
+    text-decoration: none;
+}
+.boxbtn1 span{
+    color: black;
+    background-color: white;
+    padding: 0px 8px;
+    margin-left: 10px;
+}
+.box1btns{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+}
+.box1 button:hover{
+    background-color: #e9e5e5;
+}
+.box1 a:hover{
+    color: black;
+}
+.box1btns{
+    padding-bottom: 20px;
+}
+.box1box img{
+    max-width: 90px;
+    display: block;
+}
+.box1box h2{
+    font-size: 22px;
+    font-weight: 500;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+}
+.box1box span{
+    color: rgb(0, 0, 0, 0.6);
+    font-size: 16px;
+    padding-left: 2px;
+}
+.box1box p{
+    font-size: 16px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 6%;
+    padding: 10px 0px;
+    color: black;
+}
+.box1box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.box1-1{
+   padding: 20px;
+    box-shadow: 0px 0px 20px;
+    margin-top: 20px;
+}
+.box1-1 img{
+    display: block;
+    max-width: 100%;
+}
+.box1-1 p{
+    max-width: 600px;
+    font-size: 16px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 6%;
+    padding: 10px 0px;
+    color: black;
+}
+.box1-1 h2{
+    font-size: 28px;
+    font-weight: 500;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    padding: 10px 0px;
+    color: black;
+}
+.box1-1 span{
+    color: rgb(0, 0, 0, 0.6);
+}
+.box1-1  h5{
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+}
+.boxpara span{
+    color: black;
+    font-weight: 600;
+}
+.box2-1{
+    box-shadow: 0px 0px 20px;
+    margin-top: 20px;
+    padding: 10px;
+}
+.box2-2 img{
+    display: block;
+    max-width: 90px;
+}
+.box-2{
+    background-color: black;
+    padding: 10px 15px;
+}
+.box-2 h2{
+    font-size: 28px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: white;
+}
+.box2-2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px 15px;
+}
+.box2-2 h2{
+    font-size: 28px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+}
+.box2-2 p{
+     font-size: 16px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+}
+.box2-3 p{
+    font-size: 16px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+}
+.box2-3{
+    background-color: rgb(0, 0, 0, 0.6);
+    margin-top: 10px;
+    padding: 60px 40px;
+}
+.box2-4{
+    margin: 10px 0px;
+    max-width: 600px;
+}
+.box2-4 span{
+     font-size: 16px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: center;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+    background-color: rgb(0, 0, 0, 0.6);
+}
+.box2-4 span:hover{
+    background-color: #000;
+    color: #fff;
+}
+.w3-badge, .w3-tag {
+    background-color: #000;
+    color: #fff;
+    display: inline-block;
+    padding-left: 15px;
+    padding-right: 15px;
+    text-align: center;
+}
+.w3-small {
+    font-size: 16px ;
+}
+.w3-margin-bottom {
+    margin-bottom: 16px ;
+}
+.box2-4 span{
+    flex-grow: 1;
+    flex-basis: 40px;
+}
+.box2-5 img{
+    display: block;
+    max-width: 300px;
+}
+.box2-5{
+     display: flex;
+     gap: 10px;
+     flex-wrap: wrap;
+     padding-top: 10px;
+}
+.box2-5>div{
+    flex-grow: 1;
+    flex-basis: 300px;
+}
+.box2-6{
+    font-size: 24px;
+    color: #000;
+}
+.box2-7 p{
+    font-size: 16px;
+    font-weight: 300;
+    font-family: "Oswald";
+    text-align: left;
+    line-height: 140%;
+    letter-spacing: 4%;
+    color: black;
+    padding-top: 10px;
+}
+.box2-7 form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 100%;
+}
+.box2-7 form input{
+    padding: 8px 10px;
+    color: black;
+    background-color: #fff;
+    border: 1px solid #000;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 140%;
+    letter-spacing: 4%;
+     font-family: "Oswald";
+     text-align: left;
+}
+.box2-7 form button{
+    padding: 8px 10px;
+    color: white;
+    background-color: #f44336;
+    border: 1px solid #f44336;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 140%;
+    letter-spacing: 4%;
+     font-family: "Oswald";
+     text-align: center;
+}
+.box2-7 form a{
+    color: white;
+    text-decoration: none;
+}
+/*footer*/
+footer{
+    margin-top: 20px;
+    padding: 150px 20px;
+    background-color: rgb(0, 0, 0, 0.6);
+}
+footer button{
+     padding: 8px 10px;
+    color: white;
+    background-color: #000;
+    border: 1px solid #000;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 140%;
+    letter-spacing: 4%;
+     font-family: "Oswald";
+     text-align: center;
+}
+footer a{
+    text-decoration: none;
+    color: #fff;
+}
+footer i{
+    padding-right: 5px;
+}
+/*media*/
+@media screen and (max-width:299px){
+    .nav-list{
+        display: none;
+    }
+}
+
+@media screen and (max-width:700px){
+    .header h1{
+        font-size: 36px;
+    }
+    .header p{
+        font-size: 20px;
+    }
+
+}
+@media screen and (max-width:1400px){
+    .box2-5 img{
+        max-width: 100%;
+    }
+    .box2-5 div{
+        max-width: 100%;
+    }
+}
